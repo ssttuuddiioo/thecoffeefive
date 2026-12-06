@@ -12,6 +12,7 @@ const page = (title: string, href: string) => defineLocations({ locations: [{ ti
 const pages: Record<string, { title: string; href: string }> = {
   copyHome: { title: 'Inicio', href: '/es' },
   copyServicios: { title: 'Consultorio', href: '/es/services' },
+  copyCuraduria: { title: 'Curaduría', href: '/es/curaduria' },
   copyNosotros: { title: 'Nosotros', href: '/es/about' },
   copyProceso: { title: 'Proceso', href: '/es/process' },
   copyContacto: { title: 'Contacto', href: '/es/contact' },
@@ -26,6 +27,7 @@ export const presentationResolve: PresentationPluginOptions['resolve'] = {
   mainDocuments: defineDocuments([
     singleton('/:locale', 'copyHome'),
     singleton('/:locale/services', 'copyServicios'),
+    singleton('/:locale/curaduria', 'copyCuraduria'),
     singleton('/:locale/about', 'copyNosotros'),
     singleton('/:locale/process', 'copyProceso'),
     singleton('/:locale/contact', 'copyContacto'),

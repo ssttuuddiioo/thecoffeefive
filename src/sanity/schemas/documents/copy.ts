@@ -62,6 +62,7 @@ export const copyGlobal = page('copyGlobal', 'General', [
     title: 'Menú',
     fields: [
       text('cafeVerde', 'Café verde'),
+      text('curation', 'Curaduría'),
       text('roasted', 'Tostado'),
       text('services', 'Consultorio'),
       text('about', 'Nosotros'),
@@ -79,6 +80,7 @@ export const copyGlobal = page('copyGlobal', 'General', [
       text('cafeTostado', 'Enlace: Café tostado'),
       text('merch', 'Enlace: Merch'),
       text('colServices', 'Columna: Servicios'),
+      text('curation', 'Enlace: Curaduría'),
       text('fincas', 'Enlace: Asesoría a fincas'),
       text('lab', 'Enlace: Laboratorio'),
       text('formacion', 'Enlace: Formación'),
@@ -246,6 +248,33 @@ export const copyServicios = page('copyServicios', 'Consultorio', [
       text('optionBaristaPro', 'Opción: Barista Pro'),
       text('optionOther', 'Opción: otro'),
       text('submit', 'Formulario: botón'),
+    ],
+  },
+]);
+
+export const copyCuraduria = page('copyCuraduria', 'Curaduría', [
+  {
+    name: 'curation',
+    title: 'Curaduría',
+    fields: [
+      text('photoPlaceholder', 'Texto en fotos vacías'),
+      text('heroEyebrow', 'Portada: etiqueta superior'),
+      text('heroTitle', 'Portada: titular'),
+      text('heroCta', 'Portada: botón'),
+      foto('heroPhoto', 'Portada: foto'),
+      para('intro', 'Introducción'),
+      foto('introPhoto', 'Introducción: foto'),
+      text('servicesTitle', 'Servicios: título'),
+      foto('servicesPhoto', 'Servicios: foto'),
+      rows('services', 'Servicios', 'Servicio', [text('title', 'Título'), para('body', 'Texto')]),
+      text('faqTitle', 'Preguntas: título'),
+      rows('faqs', 'Preguntas frecuentes', 'Pregunta', faqFields()),
+      text('contactTitle', 'Contacto: título'),
+      para('contactBody', 'Contacto: texto'),
+      text('emailCta', 'Contacto: botón de correo'),
+      text('mailSubject', 'Contacto: asunto del correo'),
+      text('whatsappCta', 'Contacto: botón de WhatsApp'),
+      para('whatsappMessage', 'Contacto: mensaje de WhatsApp'),
     ],
   },
 ]);
@@ -471,6 +500,7 @@ export const copyDocuments = [
   copyGlobal,
   copyHome,
   copyServicios,
+  copyCuraduria,
   copyNosotros,
   copyProceso,
   copyContacto,

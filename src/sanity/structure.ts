@@ -42,6 +42,7 @@ export const structure: StructureResolver = (S) =>
       singleton(S, 'copyGlobal', 'General'),
       singleton(S, 'copyHome', 'Inicio'),
       singleton(S, 'copyServicios', 'Consultorio'),
+      singleton(S, 'copyCuraduria', 'Curaduría'),
       singleton(S, 'copyNosotros', 'Nosotros'),
       singleton(S, 'copyProceso', 'Proceso'),
       singleton(S, 'copyContacto', 'Contacto'),

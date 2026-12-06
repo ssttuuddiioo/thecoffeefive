@@ -6,6 +6,7 @@ import type { Dictionary } from './dictionary';
 export const en: Dictionary = {
   nav: {
     cafeVerde: 'Green coffee',
+    curation: 'Curation',
     roasted: 'Roasted',
     services: 'Consulting',
     about: 'About',
@@ -104,6 +105,7 @@ export const en: Dictionary = {
     cafeTostado: 'Roasted Coffee',
     merch: 'Merch',
     colServices: 'Services',
+    curation: 'Curation',
     fincas: 'Farm Consulting',
     lab: 'Lab',
     formacion: 'Training',
@@ -269,6 +271,61 @@ export const en: Dictionary = {
     optionBaristaPro: 'Barista Pro',
     optionOther: 'Other',
     submit: 'Send',
+  },
+  curation: {
+    photoPlaceholder: 'Photo',
+    heroEyebrow: 'Curation · Roasters & importers',
+    heroTitle: 'Our Coffee Curation Services',
+    heroCta: 'Request a proposal',
+    heroPhoto: photo('', 'Cupping table'),
+    intro:
+      "At The Coffee Five, we connect producers, brands, coffee shops, and international buyers with Colombia’s most extraordinary coffee profiles. Our curation work combines rigorous sensory analysis, origin traceability, and commercial strategy to ensure every lot meets the highest quality standards. Whether you are looking to develop a signature product or elevate your current lineup, we tailor our solutions to your project's vision.",
+    introPhoto: photo('', 'Juan cupping coffee samples'),
+    servicesTitle: 'What We Do',
+    servicesPhoto: photo('', 'Green coffee lots at origin'),
+    services: [
+      {
+        title: 'Lot Selection & Origin Sourcing',
+        body: 'We identify, cup, and select exceptional coffees directly at origin. We evaluate sensory profiles, fermentation processes, and physical consistency to find the exact lot your brand or roastery is looking for.',
+      },
+      {
+        title: 'Profile Design & Product Development',
+        body: 'We craft unique cup experiences through custom blend formulation or signature microlot selection. We guide you in defining the ideal flavor profile tailored to your target market.',
+      },
+      {
+        title: 'Quality Control & Professional Cupping',
+        body: 'We audit your green or roasted coffee under international protocols (SCA). We perform thorough physical and sensory evaluations to guarantee that agreed quality standards remain intact prior to every shipment or launch.',
+      },
+      {
+        title: 'Strategic Consulting for Coffee Shops & Brands',
+        body: "We elevate your coffee program from bean selection to your bar's value proposition. We help you structure seasonal menus, train your team in sensory evaluation, and tell the authentic story behind every cup.",
+      },
+    ],
+    faqTitle: 'Frequently Asked Questions',
+    faqs: [
+      {
+        question: 'Who do you typically work with?',
+        answer: 'We partner with international roasters, importers, specialty coffee shops, hospitality brands, and producers looking to position differentiated coffees. Our scope adapts to both one-off selections and ongoing sourcing programs.',
+      },
+      {
+        question: 'What is the minimum volume required to start a curation project?',
+        answer: 'Our services are flexible and scale to your business needs, ranging from exclusive microlots for limited releases to recurring commercial volumes. Reach out with your project details so we can recommend the best fit.',
+      },
+      {
+        question: 'Do you send evaluation samples before finalizing a selection?',
+        answer: 'Yes. Once we define your target sensory profile and project requirements, we coordinate domestic or international sample shipments (green or roasted) so you can validate the quality on your own cupping table.',
+      },
+      {
+        question: 'How can I get pricing and project timelines?',
+        answer: 'Every curation project has unique technical and logistical requirements. To receive a customized proposal, harvest availability, and investment details, please contact us directly at hello@thecoffeefive.com.',
+      },
+    ],
+    contactTitle: 'Request a proposal',
+    contactBody: 'Tell us about your operation and the profile you are looking for.',
+    emailCta: 'Send an email',
+    mailSubject: 'Coffee curation',
+    whatsappCta: 'WhatsApp',
+    whatsappMessage: "Hi, I'm interested in The Coffee Five's curation services.",
   },
   about: {
     heroEyebrow: 'About Juan Medina',

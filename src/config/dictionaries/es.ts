@@ -7,6 +7,7 @@ import { photo } from '@/lib/photo';
 export const es = {
   nav: {
     cafeVerde: 'Café verde',
+    curation: 'Curaduría',
     roasted: 'Tostado',
     services: 'Consultorio',
     about: 'Nosotros',
@@ -105,6 +106,7 @@ export const es = {
     cafeTostado: 'Café Tostado',
     merch: 'Merch',
     colServices: 'Servicios',
+    curation: 'Curaduría',
     fincas: 'Asesoría a Fincas',
     lab: 'Laboratorio',
     formacion: 'Formación',
@@ -270,6 +272,61 @@ export const es = {
     optionBaristaPro: 'Barista Pro',
     optionOther: 'Otro',
     submit: 'Enviar',
+  },
+  curation: {
+    photoPlaceholder: 'Foto',
+    heroEyebrow: 'Curaduría · Tostadores e importadores',
+    heroTitle: 'Nuestros Servicios de Curaduría de Café',
+    heroCta: 'Solicitar una propuesta',
+    heroPhoto: photo('', 'Mesa de catación'),
+    intro:
+      'En The Coffee Five, conectamos a productores, marcas, cafeterías y compradores internacionales con los perfiles de café más extraordinarios de Colombia. Nuestro trabajo de curaduría combina análisis sensorial riguroso, trazabilidad en origen y estrategia comercial para garantizar que cada lote cumpla con los más altos estándares de calidad. Ya sea que busques desarrollar un producto único o elevar tu oferta actual, diseñamos soluciones a la medida de tu proyecto.',
+    introPhoto: photo('', 'Juan catando muestras de café'),
+    servicesTitle: 'Lo que hacemos',
+    servicesPhoto: photo('', 'Lotes de café verde en origen'),
+    services: [
+      {
+        title: 'Selección y Abastecimiento de Lotes (Sourcing & Curation)',
+        body: 'Identificamos, catamos y seleccionamos cafés excepcionales directamente en origen. Evaluamos perfiles sensoriales, procesos de fermentación y consistencia física para encontrar el lote exacto que tu marca o tostadora necesita.',
+      },
+      {
+        title: 'Diseño de Perfiles y Desarrollo de Producto',
+        body: 'Creamos experiencias de taza únicas mediante la formulación de blends exclusivos o la selección de microlotes de autor. Acompañamos la definición del perfil sensorial ideal según el mercado objetivo de tu negocio.',
+      },
+      {
+        title: 'Control de Calidad y Catación Profesional',
+        body: 'Auditamos tus cafés en verde o tostado bajo protocolos internacionales (SCA). Realizamos análisis físico y sensorial detallado para asegurar que la calidad pactada se mantenga intacta antes de cada embarque o lanzamiento.',
+      },
+      {
+        title: 'Asesoría Estratégica para Cafeterías y Marcas',
+        body: 'Optimizamos tu programa de café desde la selección del grano hasta la propuesta de valor en barra. Te ayudamos a estructurar menús de temporada, capacitar a tu equipo en análisis sensorial y contar la historia detrás de cada taza.',
+      },
+    ],
+    faqTitle: 'Preguntas Frecuentes',
+    faqs: [
+      {
+        question: '¿Con qué tipo de clientes trabajan?',
+        answer: 'Trabajamos con tostadores internacionales, importadores, cafeterías de especialidad, marcas de hospitalidad y productores que buscan posicionar cafés diferenciados. Adaptamos nuestro alcance tanto a compras puntuales como a programas de abastecimiento continuo.',
+      },
+      {
+        question: '¿Cuál es el volumen mínimo para iniciar un proyecto de curaduría?',
+        answer: 'Nuestros servicios son flexibles y se ajustan a la escala de cada cliente, desde microlotes exclusivos para ediciones limitadas hasta volúmenes comerciales recurrentes. Escríbenos con los detalles de tu operación para evaluar la mejor alternativa.',
+      },
+      {
+        question: '¿Realizan envíos de muestras antes de cerrar una selección?',
+        answer: 'Sí. Una vez definimos el perfil sensorial y los requisitos de tu proyecto, coordinamos el envío de muestras de evaluación (en verde o tostado) a nivel nacional e internacional para que valides la calidad en tu propia mesa de catación.',
+      },
+      {
+        question: '¿Cómo puedo conocer las tarifas y tiempos de ejecución?',
+        answer: 'Cada proyecto de curaduría tiene requerimientos técnicos y logísticos distintos. Para recibir una propuesta personalizada, disponibilidad de cosechas y detalles de inversión, contáctanos directamente a hello@thecoffeefive.com.',
+      },
+    ],
+    contactTitle: 'Solicita una propuesta',
+    contactBody: 'Cuéntanos sobre tu operación y el perfil que buscas.',
+    emailCta: 'Escribir un correo',
+    mailSubject: 'Curaduría de café',
+    whatsappCta: 'WhatsApp',
+    whatsappMessage: 'Hola, me interesa el servicio de curaduría de The Coffee Five.',
   },
   about: {
     heroEyebrow: 'Sobre Juan Medina',

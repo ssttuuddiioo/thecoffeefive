@@ -26,8 +26,8 @@ export function Header() {
   return (
     <>
       <header className="fixed top-0 left-0 right-0 z-50">
-        <div className="max-w-content mx-auto px-5 md:px-8 lg:px-20 flex items-center justify-end h-16 md:h-20">
-          <nav className="hidden lg:flex items-center gap-7">
+        <div className="max-w-content mx-auto px-5 md:px-8 xl:px-20 flex items-center justify-end h-16 md:h-20">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-7">
             {siteConfig.nav.main.map((item) => (
               <LocaleLink
                 key={item.key}

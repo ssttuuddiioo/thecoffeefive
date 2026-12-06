@@ -69,6 +69,7 @@ export function Footer() {
           <div>
             <h5 className="text-[11px] tracking-[0.15em] uppercase text-coffee-white font-bold mb-3">{t.footer.colServices}</h5>
             <ul className="space-y-0">
+              <li><LocaleLink href="/curaduria" className="text-sm text-coffee-400 hover:text-coffee-white transition-colors inline-flex items-center min-h-[36px]">{t.footer.curation}</LocaleLink></li>
               <li><LocaleLink href="/services" className="text-sm text-coffee-400 hover:text-coffee-white transition-colors inline-flex items-center min-h-[36px]">{t.footer.fincas}</LocaleLink></li>
               <li><LocaleLink href="/services" className="text-sm text-coffee-400 hover:text-coffee-white transition-colors inline-flex items-center min-h-[36px]">{t.footer.lab}</LocaleLink></li>
               <li><LocaleLink href="/services" className="text-sm text-coffee-400 hover:text-coffee-white transition-colors inline-flex items-center min-h-[36px]">{t.footer.formacion}</LocaleLink></li>

@@ -20,6 +20,7 @@ export const siteConfig = {
     // Café verde is password protected: the link opens the /acceso gate first.
     main: [
       { key: 'cafeVerde', href: '/cafe-verde' },
+      { key: 'curation', href: '/curaduria' },
       { key: 'roasted', href: '/tostado' },
       { key: 'services', href: '/services' },
       { key: 'about', href: '/about' },

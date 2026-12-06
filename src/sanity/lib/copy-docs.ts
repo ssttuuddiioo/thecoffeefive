@@ -9,6 +9,7 @@ export const COPY_DOCS = {
   copyGlobal: ['nav', 'common', 'footer', 'notFound', 'acceso'],
   copyHome: ['hero', 'signup', 'identity', 'process', 'consulting'],
   copyServicios: ['services'],
+  copyCuraduria: ['curation'],
   copyNosotros: ['about'],
   copyProceso: ['processPage'],
   copyContacto: ['contact'],
