@@ -275,15 +275,19 @@ export const es = {
   },
   curation: {
     photoPlaceholder: 'Foto',
+    gallery1: photo('/curaduria-origen.jpg', 'Origen'),
+    gallery2: photo('/curaduria-analisis.jpg', 'Análisis físico'),
+    gallery3: photo('/curaduria-empaque.jpg', 'Empaque al vacío'),
+    gallery4: photo('/curaduria-exportacion.jpg', 'Exportación'),
     heroEyebrow: 'Curaduría · Tostadores e importadores',
     heroTitle: 'Nuestros Servicios de Curaduría de Café',
     heroCta: 'Solicitar una propuesta',
-    heroPhoto: photo('', 'Mesa de catación'),
+    heroPhoto: photo('/curaduria-hero.jpg', 'Recorriendo fincas en las montañas de Colombia'),
     intro:
       'En The Coffee Five, conectamos a productores, marcas, cafeterías y compradores internacionales con los perfiles de café más extraordinarios de Colombia. Nuestro trabajo de curaduría combina análisis sensorial riguroso, trazabilidad en origen y estrategia comercial para garantizar que cada lote cumpla con los más altos estándares de calidad. Ya sea que busques desarrollar un producto único o elevar tu oferta actual, diseñamos soluciones a la medida de tu proyecto.',
-    introPhoto: photo('', 'Juan catando muestras de café'),
+    introPhoto: photo('/curaduria-intro.jpg', 'Juan Medina con un recolector en la finca'),
     servicesTitle: 'Lo que hacemos',
-    servicesPhoto: photo('', 'Lotes de café verde en origen'),
+    servicesPhoto: photo('/curaduria-catacion.jpg', 'Juan Medina catando'),
     services: [
       {
         title: 'Selección y Abastecimiento de Lotes (Sourcing & Curation)',

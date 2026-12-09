@@ -95,6 +95,25 @@ export default async function CuraduriaPage({ params }: { params: { locale: stri
         </div>
       </section>
 
+      {/* From origin to export: four photos, captioned by their alt text. */}
+      <section className="border-t border-coffee-800">
+        <div className="container-site section-padding">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+            {[c.gallery1, c.gallery2, c.gallery3, c.gallery4].map((photo, i) => (
+              <figure key={i}>
+                <div className="relative aspect-[3/4] rounded-md overflow-hidden">
+                  <PhotoSlot photo={photo} label={c.photoPlaceholder} sizes="(max-width: 1024px) 50vw, 25vw" />
+                </div>
+                <figcaption className="mt-3 text-[10px] tracking-[0.15em] uppercase text-coffee-400">
+                  <span className="text-coffee-orange mr-2">{String(i + 1).padStart(2, '0')}</span>
+                  {photo.alt}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <FaqAccordion items={c.faqs} title={c.faqTitle} />
 
       {/* Proposal request */}

@@ -274,15 +274,19 @@ export const en: Dictionary = {
   },
   curation: {
     photoPlaceholder: 'Photo',
+    gallery1: photo('/curaduria-origen.jpg', 'Origin'),
+    gallery2: photo('/curaduria-analisis.jpg', 'Physical analysis'),
+    gallery3: photo('/curaduria-empaque.jpg', 'Vacuum packed'),
+    gallery4: photo('/curaduria-exportacion.jpg', 'Export'),
     heroEyebrow: 'Curation · Roasters & importers',
     heroTitle: 'Our Coffee Curation Services',
     heroCta: 'Request a proposal',
-    heroPhoto: photo('', 'Cupping table'),
+    heroPhoto: photo('/curaduria-hero.jpg', 'Walking farms in the Colombian mountains'),
     intro:
       "At The Coffee Five, we connect producers, brands, coffee shops, and international buyers with Colombia’s most extraordinary coffee profiles. Our curation work combines rigorous sensory analysis, origin traceability, and commercial strategy to ensure every lot meets the highest quality standards. Whether you are looking to develop a signature product or elevate your current lineup, we tailor our solutions to your project's vision.",
-    introPhoto: photo('', 'Juan cupping coffee samples'),
+    introPhoto: photo('/curaduria-intro.jpg', 'Juan Medina with a picker on the farm'),
     servicesTitle: 'What We Do',
-    servicesPhoto: photo('', 'Green coffee lots at origin'),
+    servicesPhoto: photo('/curaduria-catacion.jpg', 'Juan Medina cupping'),
     services: [
       {
         title: 'Lot Selection & Origin Sourcing',
